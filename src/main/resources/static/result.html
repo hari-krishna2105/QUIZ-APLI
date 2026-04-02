@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Result & Leaderboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar glass-nav">
+        <div class="nav-brand">QuizApp</div>
+        <div class="nav-links">
+            <a href="dashboard.html" class="btn outline-btn">Dashboard</a>
+        </div>
+    </nav>
+    <div class="main-container">
+        
+        <div id="latestResultSection" class="glass-card text-center mb-4 animate-slideup" style="display: none;">
+            <h2>Quiz Complete!</h2>
+            <div class="score-display">
+                <span class="score-number" id="finalScore">0</span> / <span id="finalTotal">0</span>
+            </div>
+            <p id="scoreMessage">Great job!</p>
+        </div>
+
+        <div class="split-layout">
+            <div class="glass-card animate-fadein">
+                <h3>My Past Results</h3>
+                <table class="data-table" id="myResultsTable">
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Score</th>
+                            <th>Total</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Data populated via JS -->
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="glass-card animate-fadein">
+                <h3>Leaderboard (Top 10)</h3>
+                <table class="data-table" id="leaderboardTable">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>User ID</th>
+                            <th>Category</th>
+                            <th>Score</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Data populated via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

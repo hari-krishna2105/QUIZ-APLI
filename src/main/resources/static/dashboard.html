@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar glass-nav">
+        <div class="nav-brand">QuizApp</div>
+        <div class="nav-links">
+            <span id="userNameDisplay">Welcome, User</span>
+            <button id="logoutBtn" class="btn secondary-btn">Logout</button>
+        </div>
+    </nav>
+    <div class="main-container">
+        <header class="dashboard-header animate-fadein">
+            <h1>Select a Category to Start</h1>
+            <p>Challenge yourself and check your skills.</p>
+        </header>
+
+        <section class="categories-grid animate-slideup" id="categoriesGrid">
+            <!-- Categories injected dynamically -->
+            <div class="glass-card category-card" onclick="startQuizFlow('General')">
+                <h3>General</h3>
+                <p>Test your general knowledge</p>
+                <button class="btn primary-btn mt-2">Start Quiz</button>
+            </div>
+            <div class="glass-card category-card" onclick="startQuizFlow('Science')">
+                <h3>Science</h3>
+                <p>Explore science questions</p>
+                <button class="btn primary-btn mt-2">Start Quiz</button>
+            </div>
+            <div class="glass-card category-card" onclick="startQuizFlow('History')">
+                <h3>History</h3>
+                <p>Journey through the past</p>
+                <button class="btn primary-btn mt-2">Start Quiz</button>
+            </div>
+            <div class="glass-card category-card" onclick="startQuizFlow('Technology')">
+                <h3>Technology</h3>
+                <p>Computers, IT and more</p>
+                <button class="btn primary-btn mt-2">Start Quiz</button>
+            </div>
+        </section>
+
+        <div class="text-center mt-4 animate-fadein">
+            <a href="result.html" class="btn outline-btn">View My Past Results & Leaderboard</a>
+        </div>
+        <div class="text-center mt-2" id="adminDashboardLinkDiv" style="display: none;">
+            <a href="admin.html" class="btn warning-btn">Go to Admin Dashboard</a>
+        </div>
+    </div>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

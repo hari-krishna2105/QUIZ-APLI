@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz In Progress</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="quiz-header glass-card animate-fadein">
+            <div class="quiz-info">
+                <span class="category-badge" id="quizCategoryBadge">Category</span>
+                <span class="question-count">Question <span id="currentQuestionNum">1</span>/<span id="totalQuestionsNum">10</span></span>
+            </div>
+            <div class="timer-container">
+                <div class="timer-bar" id="timerBar"></div>
+                <span class="timer-text" id="timerText">01:00</span>
+            </div>
+        </div>
+
+        <div class="question-card glass-card animate-slideup" id="questionCard">
+            <!-- Loading state -->
+            <h2 id="questionText">Loading question...</h2>
+            
+            <div class="options-container" id="optionsContainer">
+                <!-- Options injected via JS -->
+            </div>
+        </div>
+        
+        <div class="quiz-footer text-right">
+            <button id="nextBtn" class="btn primary-btn disabled" disabled>Next Question</button>
+        </div>
+    </div>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

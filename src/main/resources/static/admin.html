@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - QuizApp</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar glass-nav">
+        <div class="nav-brand">QuizApp Admin</div>
+        <div class="nav-links">
+            <a href="dashboard.html" class="btn outline-btn">User Dashboard</a>
+            <button id="logoutBtn" class="btn secondary-btn">Logout</button>
+        </div>
+    </nav>
+    <div class="main-container admin-layout">
+        
+        <div class="glass-card animate-slideup w-100">
+            <h2>Add New Question</h2>
+            <form id="addQuestionForm" class="grid-form">
+                <div class="input-group">
+                    <label>Category</label>
+                    <select id="qCategory" required>
+                        <option value="General">General</option>
+                        <option value="Science">Science</option>
+                        <option value="History">History</option>
+                        <option value="Technology">Technology</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Difficulty</label>
+                    <select id="qDifficulty" required>
+                        <option value="EASY">Easy</option>
+                        <option value="MEDIUM">Medium</option>
+                        <option value="HARD">Hard</option>
+                    </select>
+                </div>
+                <div class="input-group full-width">
+                    <label>Question Text</label>
+                    <input type="text" id="qText" required placeholder="Enter question">
+                </div>
+                <div class="input-group">
+                    <label>Option 1</label>
+                    <input type="text" id="qOpt1" required>
+                </div>
+                <div class="input-group">
+                    <label>Option 2</label>
+                    <input type="text" id="qOpt2" required>
+                </div>
+                <div class="input-group">
+                    <label>Option 3</label>
+                    <input type="text" id="qOpt3" required>
+                </div>
+                <div class="input-group">
+                    <label>Option 4</label>
+                    <input type="text" id="qOpt4" required>
+                </div>
+                <div class="input-group full-width">
+                    <label>Correct Answer (Must match one of the options above)</label>
+                    <input type="text" id="qCorrect" required>
+                </div>
+                <div class="full-width">
+                    <button type="submit" class="btn primary-btn mt-2">Add Question</button>
+                    <p id="adminMessage" class="message"></p>
+                </div>
+            </form>
+        </div>
+
+        <div class="glass-card animate-fadein w-100 mt-4">
+            <h2>Manage Questions</h2>
+            <table class="data-table" id="questionsTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Category</th>
+                        <th>Question</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Populated via JS -->
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
